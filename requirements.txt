@@ -1,0 +1,11 @@
+fastapi 
+uvicorn
+ sqlmodel
+  psycopg[binary] 
+  alembic
+   python-jose[cryptography] 
+   passlib[bcrypt] 
+   redis
+    celery
+    httpx
+asyncpg
